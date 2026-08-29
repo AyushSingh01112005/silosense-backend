@@ -1,16 +1,16 @@
-storage_condition,temp,humidity,co2_ppm,raw_gas,rsl_hours
-"Ideal Cold Storage",13.0,88,450,500,432.0
-"Mild Cold Chamber",15.0,85,520,650,296.9
-"Cool Warehouse Ambient",22.0,80,700,850,128.2
-"Central India Normal Ambient",28.0,75,950,1100,65.0
-"Central India Summer Heatwave",34.0,65,1200,1400,33.1
-"Monsoon High Humidity Stress",30.0,92,1350,1600,39.4
-"High VOC Gas Accumulation",25.0,85,1800,2100,38.2
-"Transport Impact & Vibration",26.0,82,1000,1200,55.6
-"Acoustic Pest / Tissue Damage",27.0,84,1100,1300,55.6
-"Direct Sunlight Exposure",28.0,80,1050,1250,50.6
-"Live User Telemetry",15.8,82,1120,1850,69.6
-"Severe Summer Rot & Bruising",32.0,88,2100,2300,9.8
-"Low Temp Chilling Injury",8.0,85,500,600,224.9
-"Extreme Multi-Factor Spoilage",36.0,90,2400,2600,4.7
-"Terminal Post-Harvest Rot",38.0,95,2800,2900,3.5
+temp,humidity,co2_ppm,raw_gas,rsl_hours
+13.0,88,450,500,432.0
+15.0,85,520,650,296.9
+22.0,80,700,850,128.2
+28.0,75,950,1100,65.0
+34.0,65,1200,1400,33.1
+30.0,92,1350,1600,39.4
+25.0,85,1800,2100,38.2
+26.0,82,1000,1200,55.6
+27.0,84,1100,1300,55.6
+28.0,80,1050,1250,50.6
+15.8,82,1120,1850,69.6
+32.0,88,2100,2300,9.8
+8.0,85,500,600,224.9
+36.0,90,2400,2600,4.7
+38.0,95,2800,2900,3.5
